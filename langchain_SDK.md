@@ -12,17 +12,19 @@ Then we use LangChain to retrieve and use these configurations.
 
 ### Python Setup
 
-Open a terminal at the root of this project. Create and activate a virtual environment.
+Using virtual environments is good practice when working with Python. 
+To create one, open a terminal at the root of this project. Create and activate it as follows:
+
 ```Shell
 python -m venv .venv
 .venv\Scripts\activate  # if on Windows
 source .venv/bin/activate  # if on Unix
 ```
 
-Install the latest version of the `langchain-intersystems` module, available as a wheel from the [Early Access Program portal](https://evaluation.intersystems.com/Eval/early-access/AIHub). Make sure the version number matches the file you downloaded, and optionally use `--force-reinstall` to overwrite any earlier versions.
+Install the latest version of the `langchain-intersystems` module from PyPI:
 
 ```Shell
-pip install ./langchain_intersystems-0.0.1-py3-none-any.whl
+pip install langchain-intersystems
 ```
 
 To run this demo, you'll also need to install the `mcp`, `langchain-openai`, and `langchain-ollama` packages:
